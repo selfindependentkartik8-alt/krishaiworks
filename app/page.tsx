@@ -8,7 +8,7 @@ import ReflectiveCard from "./ReflectiveCard";
 
 /* ===================== DATA ===================== */
 
-const WA = "919015321788";
+const WA = "917807367508";
 const wa = (text: string) => `https://wa.me/${WA}?text=${encodeURIComponent(text)}`;
 
 type Project = {
@@ -861,7 +861,7 @@ export default function Home() {
           </p>
 
           <div className="mt-9 grid gap-3 sm:grid-cols-2 lg:grid-cols-4">
-            <a href="https://wa.me/919015321788" target="_blank" rel="noopener noreferrer" className="rounded-2xl border border-white/10 bg-white/[0.05] px-4 py-4 text-sm font-bold transition hover:-translate-y-0.5 hover:bg-emerald-400/10">
+            <a href="https://wa.me/917807367508" target="_blank" rel="noopener noreferrer" className="rounded-2xl border border-white/10 bg-white/[0.05] px-4 py-4 text-sm font-bold transition hover:-translate-y-0.5 hover:bg-emerald-400/10">
               💬 WhatsApp
             </a>
             <a href="https://instagram.com/krishaiworks" target="_blank" rel="noopener noreferrer" className="rounded-2xl border border-white/10 bg-white/[0.05] px-4 py-4 text-sm font-bold transition hover:-translate-y-0.5 hover:bg-pink-400/10">
